@@ -1,8 +1,13 @@
+> [!CAUTION]
+> **This is the legacy CometChat Android UI Kit (v4, last release 4.3.19). It is no longer maintained.**
+>
+> Try our new Android UI Kit: **[cometchat/cometchat-uikit-android](https://github.com/cometchat/cometchat-uikit-android)** · [Documentation](https://www.cometchat.com/docs/ui-kit/android/overview) · [Upgrade guide](https://www.cometchat.com/docs/ui-kit/android/v5/upgrading-from-v4)
+
 <p align="center">
   <img alt="CometChat" src="https://assets.cometchat.io/website/images/logos/banner.png">
 </p>
 
-# CometChat Android UI Kit
+# CometChat Android UI Kit (Legacy)
 
 The CometChat Android UI Kit provides a pre-built user interface kit that developers can use to quickly integrate a reliable & fully-featured chat experience into an existing or a new app.
 
@@ -13,9 +18,6 @@ The CometChat Android UI Kit provides a pre-built user interface kit that develo
     justify-content: center;">
    <img src="./Screenshots/overview_cometchat_screens.png">
 </div>
-
-## 🚀 Try the New v5 UI Kit!
-Discover the all-new [v5 UI Kit](https://github.com/cometchat/cometchat-uikit-android/tree/v5), featuring a completely revamped design for enhanced usability and visual appeal. With restructured components, advanced styling options, and a streamlined integration process, v5 offers a seamless, customizable experience tailored to your needs. Try it now and elevate your development workflow!
 
 ## Prerequisites
 
